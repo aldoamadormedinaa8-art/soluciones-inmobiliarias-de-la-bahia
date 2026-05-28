@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8c97a"/>
+      <stop offset="100%" style="stop-color:#a07930"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2f5a"/>
+      <stop offset="100%" style="stop-color:#0d1b3e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo circular -->
+  <circle cx="60" cy="60" r="58" fill="url(#navyGrad)"/>
+  <circle cx="60" cy="60" r="58" fill="none" stroke="url(#goldGrad)" stroke-width="2.5"/>
+
+  <!-- Casa estilizada -->
+  <g transform="translate(60,54)">
+    <!-- Techo -->
+    <polygon points="0,-26 28,2 -28,2" fill="url(#goldGrad)"/>
+    <!-- Cuerpo de la casa -->
+    <rect x="-20" y="2" width="40" height="26" fill="#fff" opacity="0.95"/>
+    <!-- Puerta -->
+    <rect x="-7" y="14" width="14" height="14" rx="7" fill="url(#goldGrad)"/>
+    <!-- Ventana izquierda -->
+    <rect x="-17" y="7" width="8" height="8" rx="2" fill="url(#goldGrad)" opacity="0.7"/>
+    <!-- Ventana derecha -->
+    <rect x="9" y="7" width="8" height="8" rx="2" fill="url(#goldGrad)" opacity="0.7"/>
+    <!-- Chimenea -->
+    <rect x="14" y="-28" width="6" height="14" fill="url(#goldGrad)"/>
+  </g>
+
+  <!-- Ola / bahía debajo -->
+  <path d="M 18 88 Q 40 80 60 88 Q 80 96 102 88" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 22 94 Q 44 86 64 94 Q 84 102 106 94" fill="none" stroke="url(#goldGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+</svg>

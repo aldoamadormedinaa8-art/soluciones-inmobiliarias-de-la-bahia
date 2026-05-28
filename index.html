@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soluciones Inmobiliarias de la Bahía | El Porvenir, Nayarit</title>
+  <meta name="description" content="Tu inmobiliaria de confianza en El Porvenir, Nayarit. Casas, terrenos y nuevos desarrollos en Riviera Nayarit con programas de financiamiento flexibles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── FLOATING WHATSAPP ── -->
+  <a href="https://wa.me/523221234567?text=Hola%2C%20me%20interesa%20conocer%20sus%20propiedades" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- ── NAVBAR ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <img src="logo.svg" alt="Soluciones Inmobiliarias de la Bahía" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-main">Soluciones Inmobiliarias</span>
+          <span class="logo-sub">de la Bahía</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#propiedades">Propiedades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#financiamiento">Financiamiento</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+        <li><a href="#contacto" class="nav-cta">Contáctanos</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920&q=80')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920&q=80')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1920&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow"><i class="fas fa-map-marker-alt"></i> El Porvenir · Riviera Nayarit · México</p>
+      <h1 class="hero-title">Tu Hogar Ideal<br /><span>En La Bahía</span></h1>
+      <p class="hero-subtitle">Casas, terrenos y desarrollos exclusivos con los mejores programas de financiamiento en Riviera Nayarit.</p>
+      <div class="hero-buttons">
+        <a href="#propiedades" class="btn btn-gold">Ver Propiedades</a>
+        <a href="#financiamiento" class="btn btn-outline">Conoce Nuestros Planes</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">+250</span><span class="stat-label">Propiedades Vendidas</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">12+</span><span class="stat-label">Años de Experiencia</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">98%</span><span class="stat-label">Clientes Satisfechos</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll"><a href="#nosotros"><i class="fas fa-chevron-down"></i></a></div>
+  </section>
+
+  <!-- ── BUSCADOR ── -->
+  <section class="search-bar-section">
+    <div class="search-box">
+      <h3>Encuentra tu Propiedad</h3>
+      <div class="search-fields">
+        <select id="searchTipo">
+          <option value="">Tipo de Propiedad</option>
+          <option value="casa">Casa</option>
+          <option value="terreno">Terreno</option>
+          <option value="depto">Departamento</option>
+          <option value="comercial">Local Comercial</option>
+        </select>
+        <select id="searchOp">
+          <option value="">Operación</option>
+          <option value="compra">Compra</option>
+          <option value="renta">Renta</option>
+          <option value="inversion">Inversión</option>
+        </select>
+        <select id="searchPrecio">
+          <option value="">Precio Máximo</option>
+          <option value="1000000">Hasta $1,000,000 MXN</option>
+          <option value="2000000">Hasta $2,000,000 MXN</option>
+          <option value="3500000">Hasta $3,500,000 MXN</option>
+          <option value="5000000">Hasta $5,000,000 MXN</option>
+          <option value="99999999">Más de $5,000,000 MXN</option>
+        </select>
+        <button class="btn btn-gold search-btn" id="searchBtn"><i class="fas fa-search"></i> Buscar</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RESULTADOS DE BÚSQUEDA ── -->
+  <section class="results-section" id="resultados" style="display:none;">
+    <div class="container">
+      <div class="results-header">
+        <div class="results-title-wrap">
+          <p class="section-eyebrow">Resultados de búsqueda</p>
+          <h2 class="section-title" id="resultsTitle">Propiedades <span class="text-gold">Disponibles</span></h2>
+          <p class="results-count" id="resultsCount"></p>
+        </div>
+        <button class="btn btn-outline-dark results-close" id="resultsClose">
+          <i class="fas fa-times"></i> Cerrar búsqueda
+        </button>
+      </div>
+      <div class="results-grid" id="resultsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── MODAL DETALLE PROPIEDAD ── -->
+  <div class="prop-modal-overlay" id="propModal">
+    <div class="prop-modal">
+      <button class="prop-modal-close" id="propModalClose"><i class="fas fa-times"></i></button>
+      <div class="prop-modal-inner">
+        <div class="prop-modal-gallery">
+          <img id="modalImg" src="" alt="" />
+          <div class="modal-badges">
+            <span class="property-badge" id="modalBadge"></span>
+            <span class="property-badge-type" id="modalType"></span>
+          </div>
+        </div>
+        <div class="prop-modal-info">
+          <h2 id="modalTitle"></h2>
+          <p class="modal-location" id="modalLocation"><i class="fas fa-map-marker-alt"></i> <span></span></p>
+          <div class="modal-price" id="modalPrice"></div>
+          <div class="modal-features" id="modalFeatures"></div>
+          <div class="modal-divider"></div>
+          <h4>Descripción</h4>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-divider"></div>
+          <h4>Detalles del inmueble</h4>
+          <div class="modal-details-grid" id="modalDetails"></div>
+          <a id="modalWA" href="#" target="_blank" class="btn btn-wa full-width">
+            <i class="fab fa-whatsapp"></i> Quiero más información
+          </a>
+          <p class="modal-note">Respuesta inmediata · Sin compromiso</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── NOSOTROS ── -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-team-wrapper">
+            <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=800&q=85" alt="Equipo Soluciones Inmobiliarias de la Bahía" class="about-img-main" />
+            <!-- Overlay degradado inferior -->
+            <div class="about-team-overlay"></div>
+            <!-- Logo de la empresa sobre la foto -->
+            <div class="about-team-logo">
+              <img src="logo.svg" alt="Logo Soluciones Inmobiliarias de la Bahía" />
+              <div class="about-team-logo-text">
+                <span>Soluciones Inmobiliarias</span>
+                <span class="sub">de la Bahía</span>
+              </div>
+            </div>
+            <!-- Etiqueta de equipo -->
+            <div class="about-team-tag">
+              <i class="fas fa-users"></i> Nuestro Equipo · El Porvenir, Nayarit
+            </div>
+          </div>
+          <div class="about-badge">
+            <i class="fas fa-award"></i>
+            <span>Miembros<br />AMPI Nayarit</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80" alt="Propiedades Nayarit" class="about-img-secondary" />
+        </div>
+        <div class="about-text" data-aos="fade-left">
+          <p class="section-eyebrow">Quiénes Somos</p>
+          <h2 class="section-title">Expertos en el<br /><span class="text-gold">Mercado de la Bahía</span></h2>
+          <p>Somos la inmobiliaria líder en El Porvenir, Nayarit, con más de 12 años conectando familias con su hogar ideal en la zona de mayor crecimiento de Riviera Nayarit.</p>
+          <p>Nuestro equipo de asesores certificados te guía en cada paso: desde la búsqueda de tu propiedad hasta la firma de escrituras, con total transparencia y compromiso.</p>
+          <div class="about-features">
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Asesoría personalizada 360°</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Gestión de trámites y escrituración</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Financiamiento con todos los bancos</div>
+            <div class="feature-item"><i class="fas fa-check-circle"></i> Valuación profesional certificada</div>
+          </div>
+          <a href="#contacto" class="btn btn-gold mt-2">Agenda Tu Cita</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROPIEDADES ── -->
+  <section class="properties" id="propiedades">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Portafolio</p>
+        <h2 class="section-title">Propiedades <span class="text-gold">Destacadas</span></h2>
+        <p class="section-subtitle">Selección exclusiva de inmuebles en El Porvenir y Riviera Nayarit</p>
+      </div>
+      <div class="properties-tabs">
+        <button class="tab-btn active" data-filter="all">Todos</button>
+        <button class="tab-btn" data-filter="casa">Casas</button>
+        <button class="tab-btn" data-filter="terreno">Terrenos</button>
+        <button class="tab-btn" data-filter="depto">Departamentos</button>
+      </div>
+      <div class="properties-grid">
+
+        <div class="property-card" data-category="casa">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" alt="Casa El Porvenir" />
+            <span class="property-badge">En Venta</span>
+            <span class="property-badge-type">Casa</span>
+          </div>
+          <div class="property-body">
+            <h3>Residencia Jardín Real</h3>
+            <p class="property-location"><i class="fas fa-map-marker-alt"></i> El Porvenir, Bahía de Banderas</p>
+            <div class="property-features">
+              <span><i class="fas fa-bed"></i> 3 Rec.</span>
+              <span><i class="fas fa-bath"></i> 3 Baños</span>
+              <span><i class="fas fa-ruler-combined"></i> 81 m²</span>
+              <span><i class="fas fa-car"></i> 1 Lugar</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">$2,100,000 MXN</span>
+              <a href="#contacto" class="btn-sm btn-gold">Ver Más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card featured" data-category="casa">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600&q=80" alt="Casa Premium Nayarit" />
+            <span class="property-badge">Nuevo</span>
+            <span class="property-badge-type">Casa Premium</span>
+          </div>
+          <div class="property-body">
+            <h3>Villa Bahía Sunset</h3>
+            <p class="property-location"><i class="fas fa-map-marker-alt"></i> Fraccionamiento Los Mangos, Nayarit</p>
+            <div class="property-features">
+              <span><i class="fas fa-bed"></i> 4 Rec.</span>
+              <span><i class="fas fa-bath"></i> 4 Baños</span>
+              <span><i class="fas fa-ruler-combined"></i> 250 m²</span>
+              <span><i class="fas fa-swimming-pool"></i> Alberca</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">$3,850,000 MXN</span>
+              <a href="#contacto" class="btn-sm btn-gold">Ver Más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card" data-category="terreno">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1628624747186-a941c476b7ef?w=600&q=80" alt="Terreno Nayarit" />
+            <span class="property-badge">Oportunidad</span>
+            <span class="property-badge-type">Terreno</span>
+          </div>
+          <div class="property-body">
+            <h3>Lote Residencial El Porvenir</h3>
+            <p class="property-location"><i class="fas fa-map-marker-alt"></i> El Porvenir, Bahía de Banderas</p>
+            <div class="property-features">
+              <span><i class="fas fa-ruler-combined"></i> 238 m²</span>
+              <span><i class="fas fa-road"></i> Frente a calle</span>
+              <span><i class="fas fa-bolt"></i> Servicios</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">$1,200,000 MXN</span>
+              <a href="#contacto" class="btn-sm btn-gold">Ver Más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card" data-category="depto">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&q=80" alt="Departamento Riviera Nayarit" />
+            <span class="property-badge">En Renta</span>
+            <span class="property-badge-type">Departamento</span>
+          </div>
+          <div class="property-body">
+            <h3>Depto. Vista Marina</h3>
+            <p class="property-location"><i class="fas fa-map-marker-alt"></i> Riviera Nayarit</p>
+            <div class="property-features">
+              <span><i class="fas fa-bed"></i> 2 Rec.</span>
+              <span><i class="fas fa-bath"></i> 2 Baños</span>
+              <span><i class="fas fa-ruler-combined"></i> 95 m²</span>
+              <span><i class="fas fa-building"></i> Piso 4</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">$12,500 MXN/mes</span>
+              <a href="#contacto" class="btn-sm btn-gold">Ver Más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card" data-category="terreno">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Terreno grande Nayarit" />
+            <span class="property-badge">Inversión</span>
+            <span class="property-badge-type">Terreno</span>
+          </div>
+          <div class="property-body">
+            <h3>Lote Residencial Premium</h3>
+            <p class="property-location"><i class="fas fa-map-marker-alt"></i> Mezcales, Nayarit</p>
+            <div class="property-features">
+              <span><i class="fas fa-ruler-combined"></i> 794 m²</span>
+              <span><i class="fas fa-tree"></i> Arbolado</span>
+              <span><i class="fas fa-bolt"></i> Servicios</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">$4,000,000 MXN</span>
+              <a href="#contacto" class="btn-sm btn-gold">Ver Más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="property-card" data-category="casa">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?w=600&q=80" alt="Casa con piscina" />
+            <span class="property-badge">Exclusivo</span>
+            <span class="property-badge-type">Casa</span>
+          </div>
+          <div class="property-body">
+            <h3>Casa Palmas del Valle</h3>
+            <p class="property-location"><i class="fas fa-map-marker-alt"></i> San Vicente, Bahía de Banderas</p>
+            <div class="property-features">
+              <span><i class="fas fa-bed"></i> 3 Rec.</span>
+              <span><i class="fas fa-bath"></i> 2 Baños</span>
+              <span><i class="fas fa-ruler-combined"></i> 120 m²</span>
+              <span><i class="fas fa-car"></i> 2 Lugares</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">$2,600,000 MXN</span>
+              <a href="#contacto" class="btn-sm btn-gold">Ver Más</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div id="noResults" class="no-results" style="display:none;">
+        <i class="fas fa-search"></i>
+        <p>No encontramos propiedades con esos filtros.</p>
+        <a href="#contacto" class="btn btn-gold">Contáctanos y te ayudamos</a>
+      </div>
+      <div class="text-center mt-3">
+        <a href="#contacto" class="btn btn-outline-dark">Ver Todo el Portafolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NUEVOS PROYECTOS ── -->
+  <section class="projects" id="proyectos">
+    <div class="container">
+      <div class="section-header light">
+        <p class="section-eyebrow gold">Nuevos Desarrollos</p>
+        <h2 class="section-title white">Proyectos en <span class="text-gold">Desarrollo</span></h2>
+        <p class="section-subtitle light-sub">Invierte desde hoy en los desarrollos con mayor plusvalía de Riviera Nayarit</p>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=800&q=80" alt="Residencial Bahía" />
+            <div class="project-overlay">
+              <span class="project-status on-process">En Construcción</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Residencial Bahía Verde</h3>
+            <p class="project-location"><i class="fas fa-map-marker-alt"></i> El Porvenir, Nayarit</p>
+            <p class="project-desc">48 casas sustentables con paneles solares, áreas verdes comunes, alberca, gimnasio y seguridad 24/7. El nuevo estándar de vida en Riviera Nayarit.</p>
+            <div class="project-details">
+              <div><i class="fas fa-home"></i><span>48 Unidades</span></div>
+              <div><i class="fas fa-ruler-combined"></i><span>90–180 m²</span></div>
+              <div><i class="fas fa-calendar-alt"></i><span>Entrega: Q4 2026</span></div>
+            </div>
+            <div class="project-price-range">Desde <strong>$2,200,000 MXN</strong></div>
+            <a href="#contacto" class="btn btn-gold full-width">Apartar Ahora</a>
+          </div>
+        </div>
+
+        <div class="project-card highlight">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80" alt="Torres Marina" />
+            <div class="project-overlay">
+              <span class="project-status pre-sale">Preventa</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Torres Marina Nayarit</h3>
+            <p class="project-location"><i class="fas fa-map-marker-alt"></i> Riviera Nayarit</p>
+            <p class="project-desc">Exclusivo condominio de 3 torres con vista a la bahía. Departamentos de 1, 2 y 3 recámaras con amenidades de resort. Ideal para inversión vacacional o Airbnb.</p>
+            <div class="project-details">
+              <div><i class="fas fa-building"></i><span>3 Torres</span></div>
+              <div><i class="fas fa-ruler-combined"></i><span>60–140 m²</span></div>
+              <div><i class="fas fa-calendar-alt"></i><span>Entrega: Q2 2027</span></div>
+            </div>
+            <div class="project-price-range">Desde <strong>$1,850,000 MXN</strong></div>
+            <a href="#contacto" class="btn btn-gold full-width">Solicitar Info</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-img">
+            <img src="https://images.unsplash.com/photo-1571939228382-b2f2b585ce15?w=800&q=80" alt="Parque Industrial" />
+            <div class="project-overlay">
+              <span class="project-status planning">Planeación</span>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3>Villas El Porvenir Golf</h3>
+            <p class="project-location"><i class="fas fa-map-marker-alt"></i> El Porvenir, Bahía de Banderas</p>
+            <p class="project-desc">Exclusivo fraccionamiento de villas de lujo con campo de golf privado, club de playa, marina y amenidades de clase mundial. Vivir de forma extraordinaria.</p>
+            <div class="project-details">
+              <div><i class="fas fa-home"></i><span>24 Villas</span></div>
+              <div><i class="fas fa-ruler-combined"></i><span>300–600 m²</span></div>
+              <div><i class="fas fa-calendar-alt"></i><span>Entrega: Q3 2027</span></div>
+            </div>
+            <div class="project-price-range">Desde <strong>$8,500,000 MXN</strong></div>
+            <a href="#contacto" class="btn btn-gold full-width">Pre-Registro</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FINANCIAMIENTO ── -->
+  <section class="financing" id="financiamiento">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Planes Flexibles</p>
+        <h2 class="section-title">Programas de <span class="text-gold">Financiamiento</span></h2>
+        <p class="section-subtitle">Diseñamos el plan perfecto para que la distancia entre tú y tu hogar sea solo un paso</p>
+      </div>
+      <div class="financing-grid">
+
+        <div class="plan-card">
+          <div class="plan-icon"><i class="fas fa-hand-holding-usd"></i></div>
+          <h3>Plan Enganche Mínimo</h3>
+          <div class="plan-highlight">Desde 10% de Enganche</div>
+          <ul>
+            <li><i class="fas fa-check"></i> Enganche desde 10%</li>
+            <li><i class="fas fa-check"></i> Mensualidades accesibles</li>
+            <li><i class="fas fa-check"></i> Plazos hasta 20 años</li>
+            <li><i class="fas fa-check"></i> Sin penalización por adelantos</li>
+            <li><i class="fas fa-check"></i> Crédito Infonavit o Fovissste</li>
+          </ul>
+          <a href="#contacto" class="btn btn-gold">Aplica Ahora</a>
+        </div>
+
+        <div class="plan-card featured">
+          <div class="plan-badge-top">Más Popular</div>
+          <div class="plan-icon gold"><i class="fas fa-star"></i></div>
+          <h3>Plan Ahorra y Compra</h3>
+          <div class="plan-highlight">30% Enganche · 70% en pagos</div>
+          <ul>
+            <li><i class="fas fa-check"></i> Ahorra en 24 a 36 meses</li>
+            <li><i class="fas fa-check"></i> Precio congelado desde el inicio</li>
+            <li><i class="fas fa-check"></i> Escrituración al completar enganche</li>
+            <li><i class="fas fa-check"></i> Financiamiento directo con nosotros</li>
+            <li><i class="fas fa-check"></i> Asesor dedicado para tu expediente</li>
+          </ul>
+          <a href="#contacto" class="btn btn-dark">Solicitar Información</a>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-icon"><i class="fas fa-university"></i></div>
+          <h3>Plan Crédito Bancario</h3>
+          <div class="plan-highlight">Trabajamos con +10 bancos</div>
+          <ul>
+            <li><i class="fas fa-check"></i> BBVA, Santander, Banorte y más</li>
+            <li><i class="fas fa-check"></i> Gestión de trámites incluida</li>
+            <li><i class="fas fa-check"></i> Tasas desde el 9.5% anual</li>
+            <li><i class="fas fa-check"></i> Pre-aprobación en 48 horas</li>
+            <li><i class="fas fa-check"></i> Asesoría legal y notarial</li>
+          </ul>
+          <a href="#contacto" class="btn btn-gold">Cotizar</a>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-icon"><i class="fas fa-coins"></i></div>
+          <h3>Plan Inversionista</h3>
+          <div class="plan-highlight">Pago de Contado con Descuento</div>
+          <ul>
+            <li><i class="fas fa-check"></i> Hasta 8% de descuento al contado</li>
+            <li><i class="fas fa-check"></i> Rendimiento anual del 12 al 18%</li>
+            <li><i class="fas fa-check"></i> Gestión de renta vacacional</li>
+            <li><i class="fas fa-check"></i> Reportes mensuales de inversión</li>
+            <li><i class="fas fa-check"></i> Plusvalía garantizada en la zona</li>
+          </ul>
+          <a href="#contacto" class="btn btn-gold">Agendar Reunión</a>
+        </div>
+
+      </div>
+
+      <div class="calculator-cta">
+        <i class="fas fa-calculator"></i>
+        <div>
+          <h4>¿Cuánto pagarías al mes?</h4>
+          <p>Habla con nuestro asesor y recibe una simulación de pago personalizada sin compromiso.</p>
+        </div>
+        <a href="https://wa.me/523221234567?text=Quiero%20una%20simulaci%C3%B3n%20de%20financiamiento" class="btn btn-gold" target="_blank"><i class="fab fa-whatsapp"></i> Simular Ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RESEÑAS ── -->
+  <section class="reviews" id="resenas">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Testimonios</p>
+        <h2 class="section-title">Lo que Dicen<br /><span class="text-gold">Nuestros Clientes</span></h2>
+      </div>
+      <div class="reviews-grid">
+
+        <div class="review-card">
+          <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="review-text">"Increíble experiencia. El asesor nos guió en todo momento, desde la búsqueda hasta la firma de escrituras. Encontramos la casa de nuestros sueños en El Porvenir con un plan de pago que se ajustó perfectamente a nuestro presupuesto."</p>
+          <div class="review-author">
+            <div class="review-avatar">MR</div>
+            <div>
+              <span class="review-name">Martha Rodríguez</span>
+              <span class="review-detail">Compró casa en El Porvenir · 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card highlight">
+          <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="review-text">"Buscaba invertir en Riviera Nayarit y Soluciones Inmobiliarias de la Bahía me asesoró con el proyecto perfecto. Mi departamento ya genera renta vacacional y el rendimiento ha superado mis expectativas. ¡100% recomendados!"</p>
+          <div class="review-author">
+            <div class="review-avatar gold">JH</div>
+            <div>
+              <span class="review-name">Jorge Hernández</span>
+              <span class="review-detail">Inversionista · Torres Marina · 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="review-text">"Llegué sin saber nada del proceso de compra y me explicaron todo con paciencia. El trámite de mi crédito Infonavit lo gestionaron ellos y en menos de 3 meses ya tenía mi casa. ¡Excelente servicio y muy profesionales!"</p>
+          <div class="review-author">
+            <div class="review-avatar">AL</div>
+            <div>
+              <span class="review-name">Ana Lucía Pérez</span>
+              <span class="review-detail">Crédito Infonavit · Bahía de Banderas · 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="review-text">"Lo que más me gustó fue la honestidad y la transparencia. Nunca me presionaron. Me mostraron opciones reales y me ayudaron a encontrar un terreno en El Porvenir con el mejor precio. Ya empezamos la construcción."</p>
+          <div class="review-author">
+            <div class="review-avatar">CR</div>
+            <div>
+              <span class="review-name">Carlos Ramírez</span>
+              <span class="review-detail">Compró terreno · El Porvenir · 2024</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+          <p class="review-text">"Gracias a su plan 'Ahorra y Compra' pude juntar el enganche en solo dos años sin descapitalizarme. El precio lo congelaron desde el primer día. Un esquema muy inteligente para familias que quieren su patrimonio."</p>
+          <div class="review-author">
+            <div class="review-avatar">LG</div>
+            <div>
+              <span class="review-name">Laura Gómez</span>
+              <span class="review-detail">Plan Ahorra y Compra · Nayarit · 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="review-text">"Compré en preventa el Residencial Bahía Verde y el proceso fue rapidísimo. El equipo siempre estuvo disponible por WhatsApp y me enviaban avances de la construcción mensualmente. ¡Muy profesionales y confiables!"</p>
+          <div class="review-author">
+            <div class="review-avatar">FM</div>
+            <div>
+              <span class="review-name">Fernando Mora</span>
+              <span class="review-detail">Preventa Residencial Bahía Verde · 2025</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- GOOGLE RATING BADGE -->
+      <div class="rating-badge">
+        <i class="fab fa-google"></i>
+        <div class="rating-info">
+          <div class="rating-stars-sm">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <span><strong>4.9 / 5</strong> · +180 reseñas en Google</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── POR QUÉ ELEGIRNOS ── -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Nuestra Promesa</p>
+        <h2 class="section-title">¿Por Qué Elegir<br /><span class="text-gold">Soluciones Inmobiliarias?</span></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+          <h4>Seguridad Jurídica</h4>
+          <p>Todas nuestras propiedades cuentan con escrituras en regla, sin problemas legales.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-headset"></i></div>
+          <h4>Soporte 24/7</h4>
+          <p>Asesores disponibles por WhatsApp, teléfono y correo en todo momento.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+          <h4>Alta Plusvalía</h4>
+          <p>Riviera Nayarit es la zona con mayor crecimiento inmobiliario del Pacífico mexicano.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-file-contract"></i></div>
+          <h4>Trámites Sin Estrés</h4>
+          <p>Nos encargamos de toda la papelería: crédito, escrituración y registro ante notario.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-tags"></i></div>
+          <h4>Precios Transparentes</h4>
+          <p>Sin costos ocultos. El precio que ves es el precio que pagas. Siempre.</p>
+        </div>
+        <div class="why-item">
+          <div class="why-icon"><i class="fas fa-handshake"></i></div>
+          <h4>Compromiso Real</h4>
+          <p>No cerramos la venta, construimos relaciones de largo plazo con cada familia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REDES SOCIALES ── -->
+  <section class="social-section">
+    <div class="container">
+      <div class="social-content">
+        <h3>Síguenos en Redes Sociales</h3>
+        <p>Descubre propiedades, consejos de inversión, avances de proyectos y mucho más</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com" target="_blank" class="social-btn facebook">
+            <i class="fab fa-facebook-f"></i>
+            <span>Facebook</span>
+          </a>
+          <a href="https://www.instagram.com" target="_blank" class="social-btn instagram">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+          </a>
+          <a href="https://wa.me/523221234567" target="_blank" class="social-btn whatsapp">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+          </a>
+          <a href="https://www.tiktok.com" target="_blank" class="social-btn tiktok">
+            <i class="fab fa-tiktok"></i>
+            <span>TikTok</span>
+          </a>
+          <a href="https://www.youtube.com" target="_blank" class="social-btn youtube">
+            <i class="fab fa-youtube"></i>
+            <span>YouTube</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACTO ── -->
+  <section class="contact" id="contacto">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-eyebrow">Contáctanos</p>
+          <h2 class="section-title white">Hablemos de<br /><span class="text-gold">Tu Nuevo Hogar</span></h2>
+          <p class="contact-sub">Nuestros asesores están listos para orientarte sin compromiso. Escríbenos, llámanos o visítanos.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Oficina Principal</strong>
+                <span>El Porvenir, Bahía de Banderas, Nayarit, México</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <div>
+                <strong>Teléfono / WhatsApp</strong>
+                <a href="tel:+523221234567">+52 (322) 123-4567</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Correo Electrónico</strong>
+                <a href="mailto:info@solucionesinmobiliariasdelabahia.mx">info@solucionesinmobiliariasdelabahia.mx</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>Horario de Atención</strong>
+                <span>Lun–Sáb: 9:00 AM – 7:00 PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social">
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/523221234567" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contactForm">
+            <h3>Solicita Información</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <input type="text" placeholder="Tu nombre completo" required />
+              </div>
+              <div class="form-group">
+                <input type="tel" placeholder="Teléfono / WhatsApp" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Correo electrónico" />
+            </div>
+            <div class="form-group">
+              <select>
+                <option value="">¿En qué puedo ayudarte?</option>
+                <option>Comprar una casa</option>
+                <option>Comprar un terreno</option>
+                <option>Rentar una propiedad</option>
+                <option>Invertir en un proyecto</option>
+                <option>Información sobre financiamiento</option>
+                <option>Vender mi propiedad</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Cuéntanos más sobre lo que buscas..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold full-width">
+              <i class="fas fa-paper-plane"></i> Enviar Mensaje
+            </button>
+            <p class="form-note">Tu información es confidencial. No hacemos spam.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <!-- MAPA -->
+    <div class="map-wrapper">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14948.89!2d-105.2867!3d20.7167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x84214870c1db5b63%3A0x0!2sEl+Porvenir%2C+Nayarit!5e0!3m2!1ses!2smx!4v1"
+        width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <img src="logo.svg" alt="Soluciones Inmobiliarias de la Bahía" class="footer-logo" />
+          <div class="logo-text">
+            <span class="logo-main">Soluciones Inmobiliarias</span>
+            <span class="logo-sub">de la Bahía</span>
+          </div>
+          <p>Tu inmobiliaria de confianza en El Porvenir, Nayarit. Hacemos realidad el sueño de tener hogar propio.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/523221234567" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navegar</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#propiedades">Propiedades</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#financiamiento">Financiamiento</a></li>
+            <li><a href="#resenas">Reseñas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Propiedades</h4>
+          <ul>
+            <li><a href="#propiedades">Casas en Venta</a></li>
+            <li><a href="#propiedades">Terrenos</a></li>
+            <li><a href="#propiedades">Departamentos</a></li>
+            <li><a href="#proyectos">Nuevos Proyectos</a></li>
+            <li><a href="#financiamiento">Crédito Infonavit</a></li>
+            <li><a href="#financiamiento">Crédito Bancario</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contacto</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt"></i> El Porvenir, Bahía de Banderas, Nayarit</li>
+            <li><i class="fas fa-phone-alt"></i> <a href="tel:+523221234567">+52 (322) 123-4567</a></li>
+            <li><i class="fas fa-envelope"></i> <a href="mailto:info@solucionesinmobiliariasdelabahia.mx">info@solucionesinmobiliariasdelabahia.mx</a></li>
+            <li><i class="fas fa-clock"></i> Lun–Sáb: 9:00 AM – 7:00 PM</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Soluciones Inmobiliarias de la Bahía · El Porvenir, Nayarit, México · Todos los derechos reservados.</p>
+        <p>Miembro AMPI Nayarit · Cedula Profesional #XXXXXX</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
